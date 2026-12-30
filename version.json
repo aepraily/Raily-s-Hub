@@ -1,1 +1,1 @@
-{"version": "1.8.1", "notes": "Music panel", "changes": ["Load is now Music, with a new icon"]}
+{"version": "1.9.1", "notes": "Convert panel, MEGA and tidy up", "changes": ["Render panel is back", "New Convert panel: MKV and H.265 to MP4", "The downloader moved to Convert", "Send HandBrake results to MEGA", "Tidy up the project in Settings"]}
