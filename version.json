@@ -1,1 +1,1 @@
-{"version": "1.5.0", "notes": "Better intro maker and progress bars", "changes": ["Intro maker cuts at scene changes and uses few keyframes", "2 frames are split off, not deleted", "Drag the side bar icons to sort them", "Downloads go straight into After Effects", "Progress bars everywhere"]}
+{"version": "1.8.1", "notes": "Music panel", "changes": ["Load is now Music, with a new icon"]}
