@@ -1,1 +1,1 @@
-{"version": "2.0.2", "notes": "Mixtape follows the beats", "changes": ["CHANGED: Mixtape clip length now follows your beat markers instead of a length choice", "CHANGED: Mixtape clips stay at 100% with one fixed position and no keyframes"]}
+{"version": "2.0.3", "notes": "Converter fix", "changes": ["FIXED: MKV to MP4 picks the audio track more reliably", "CHANGED: If converting fails, the real reason is shown"]}
