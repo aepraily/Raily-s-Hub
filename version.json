@@ -1,1 +1,1 @@
-{"version": "1.9.1", "notes": "Convert panel, MEGA and tidy up", "changes": ["Render panel is back", "New Convert panel: MKV and H.265 to MP4", "The downloader moved to Convert", "Send HandBrake results to MEGA", "Tidy up the project in Settings"]}
+{"version": "2.0.2", "notes": "Mixtape follows the beats", "changes": ["CHANGED: Mixtape clip length now follows your beat markers instead of a length choice", "CHANGED: Mixtape clips stay at 100% with one fixed position and no keyframes"]}
