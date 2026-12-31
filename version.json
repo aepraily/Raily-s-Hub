@@ -1,1 +1,1 @@
-{"version": "2.0.3", "notes": "Converter fix", "changes": ["FIXED: MKV to MP4 picks the audio track more reliably", "CHANGED: If converting fails, the real reason is shown"]}
+{"version": "2.0.4", "notes": "Voices in 5.1 files", "changes": ["FIXED: Voices from 5.1 episodes are now clearly in the MP4"]}
